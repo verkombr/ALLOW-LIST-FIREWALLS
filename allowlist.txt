@@ -1,6 +1,6 @@
 # ALLOW LIST
 # Redes que NUNCA devem ser bloqueadas (infra Verkom + RFC1918 + provedores)
-# Total: 2060 redes
+# Total: 2061 redes
 
 #Starlink
 103.235.92.0/23
@@ -1982,6 +1982,7 @@
 #Liberacoes VPN SSL (sob demanda)
 107.151.163.0/24
 128.203.0.0/16
+129.227.120.0/21
 138.122.40.0/22
 152.250.0.0/16
 162.120.128.0/17
