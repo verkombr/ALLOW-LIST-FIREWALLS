@@ -1,6 +1,6 @@
 # ALLOW LIST
 # Redes que NUNCA devem ser bloqueadas (infra Verkom + RFC1918 + provedores)
-# Total: 2063 redes
+# Total: 2065 redes
 
 #Starlink
 103.235.92.0/23
@@ -2089,3 +2089,5 @@
 177.104.0.0/16
 191.13.80.89/32
 192.168.0.0/16
+198.51.100.10/32
+198.51.100.12/32
